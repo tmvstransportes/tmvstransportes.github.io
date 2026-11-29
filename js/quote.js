@@ -67,7 +67,7 @@
   function pinIcon(letter, cls) {
     return L.divIcon({ className: '', html: '<div class="pin ' + cls + '"><span>' + letter + '</span></div>', iconSize: [34, 34], iconAnchor: [17, 34] });
   }
-  var TRUCK_SVG = '<svg viewBox="0 0 200 80" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="42" width="118" height="7" rx="2" fill="#c9ced6"/><path d="M8 42l-6 9h12z" fill="#aab1bd"/><rect x="10" y="49" width="170" height="9" rx="2" fill="#17294a"/><path d="M122 58V22h28l20 18 12 4v14z" fill="#17294a"/><path d="M128 27h19l15 13h-34z" fill="#9fc3e8"/><rect x="122" y="46" width="60" height="4" fill="#f26a1b"/><rect x="131" y="16" width="14" height="6" rx="2" fill="#f26a1b"/><g fill="#0b1628"><circle cx="40" cy="62" r="11"/><circle cx="98" cy="62" r="11"/><circle cx="158" cy="62" r="11"/></g><g fill="#c9ced6"><circle cx="40" cy="62" r="4.5"/><circle cx="98" cy="62" r="4.5"/><circle cx="158" cy="62" r="4.5"/></g></svg>';
+  var TRUCK_SVG = '<svg viewBox="0 0 200 80" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="42" width="118" height="7" rx="2" fill="#c9ced6"/><path d="M8 42l-6 9h12z" fill="#aab1bd"/><rect x="10" y="49" width="170" height="9" rx="2" fill="#17294a"/><path d="M122 58V22h28l20 18 12 4v14z" fill="#17294a"/><path d="M128 27h19l15 13h-34z" fill="#9fc3e8"/><rect x="122" y="46" width="60" height="4" fill="#f26a1b"/><rect x="131" y="16" width="14" height="6" rx="2" fill="#f26a1b"/><g fill="#0b1628"><circle cx="58" cy="62" r="11"/><circle cx="158" cy="62" r="11"/></g><g fill="#c9ced6"><circle cx="58" cy="62" r="4.5"/><circle cx="158" cy="62" r="4.5"/></g></svg>';
 
   function initMap() {
     var holder = $('#map');
